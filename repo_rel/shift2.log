@@ -1,0 +1,11 @@
+mixture 6123 {'base': 3398, 'dispatch': 566, 'topology': 566, 'sevtau': 457, 'weak': 566, 'ops': 570}
+rep 0 140 {'base': 0.012, 'dispatch': 0.15, 'topology': 0.054, 'sevtau': 0.017, 'weak': 0.02, 'ops': 0.178}
+rep 1 82 {'base': 0.015, 'dispatch': 0.12, 'topology': 0.078, 'sevtau': 0.002, 'weak': 0.036, 'ops': 0.21}
+rep 2 65 {'base': 0.003, 'dispatch': 0.135, 'topology': 0.026, 'sevtau': 0.007, 'weak': 0.0, 'ops': 0.278}
+rep 3 77 {'base': 0.015, 'dispatch': 0.071, 'topology': 0.05, 'sevtau': 0.043, 'weak': 0.015, 'ops': 0.197}
+rep 4 102 {'base': 0.023, 'dispatch': 0.098, 'topology': 0.064, 'sevtau': 0.028, 'weak': 0.021, 'ops': 0.155}
+rep 5 94 {'base': 0.034, 'dispatch': 0.097, 'topology': 0.062, 'sevtau': 0.0, 'weak': 0.0, 'ops': 0.178}
+rep 6 93 {'base': 0.025, 'dispatch': 0.081, 'topology': 0.07, 'sevtau': 0.0, 'weak': 0.019, 'ops': 0.203}
+rep 7 96 {'base': 0.045, 'dispatch': 0.117, 'topology': 0.064, 'sevtau': 0.0, 'weak': 0.03, 'ops': 0.095}
+rep 8 100 {'base': 0.029, 'dispatch': 0.06, 'topology': 0.092, 'sevtau': 0.004, 'weak': 0.0, 'ops': 0.206}
+rep 9 79 {'base': 0.024, 'dispatch': 0.088, 'topology': 0.049, 'sevtau': 0.009, 'weak': 0.018, 'ops': 0.187}

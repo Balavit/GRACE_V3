@@ -1,0 +1,11 @@
+wecc n 480 unstable 0.138 lines 162 ng 29
+wecc rep 0 time 58 A fdr 0.002 B fdr 0.002
+wecc rep 1 time 60 A fdr 0.001 B fdr 0.0127
+wecc rep 2 time 63 A fdr 0.0 B fdr 0.0145
+wecc rep 3 time 64 A fdr 0.0 B fdr 0.0
+wecc rep 4 time 64 A fdr 0.0 B fdr 0.0123
+wecc rep 5 time 64 A fdr 0.0025 B fdr 0.0158
+wecc rep 6 time 65 A fdr 0.0 B fdr 0.0
+wecc rep 7 time 61 A fdr 0.0011 B fdr 0.0
+wecc rep 8 time 58 A fdr 0.0 B fdr 0.0067
+wecc rep 9 time 58 A fdr 0.0 B fdr 0.0103

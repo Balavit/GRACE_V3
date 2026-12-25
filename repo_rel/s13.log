@@ -1,0 +1,10 @@
+rep 0 159 S1 crc fdr 0.047 S3 shift fdr 0.084 naive fdr 0.107
+rep 1 124 S1 crc fdr 0.039 S3 shift fdr 0.057 naive fdr 0.069
+rep 2 120 S1 crc fdr 0.049 S3 shift fdr 0.069 naive fdr 0.041
+rep 3 123 S1 crc fdr 0.049 S3 shift fdr 0.085 naive fdr 0.141
+rep 4 125 S1 crc fdr 0.043 S3 shift fdr 0.096 naive fdr 0.117
+rep 5 124 S1 crc fdr 0.048 S3 shift fdr 0.095 naive fdr 0.157
+rep 6 124 S1 crc fdr 0.046 S3 shift fdr 0.091 naive fdr 0.083
+rep 7 122 S1 crc fdr 0.048 S3 shift fdr 0.083 naive fdr 0.146
+rep 8 122 S1 crc fdr 0.05 S3 shift fdr 0.084 naive fdr 0.128
+rep 9 159 S1 crc fdr 0.046 S3 shift fdr 0.076 naive fdr 0.163

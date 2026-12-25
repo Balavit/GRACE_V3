@@ -1,0 +1,16 @@
+base 3398 0.221 {'dispatch': (566, np.float64(0.279)), 'topology': (566, np.float64(0.216)), 'sevtau': (457, np.float64(0.667)), 'weak': (566, np.float64(0.359)), 'ops': (570, np.float64(0.37))}
+rep 0 64 {'dispatch': 0.185, 'topology': 0.11, 'sevtau': 0.096, 'weak': 0.051, 'ops': 0.591}
+rep 1 76 {'dispatch': 0.231, 'topology': 0.106, 'sevtau': 0.056, 'weak': 0.045, 'ops': 0.612}
+rep 2 90 {'dispatch': 0.233, 'topology': 0.063, 'sevtau': 0.072, 'weak': 0.033, 'ops': 0.6}
+rep 3 76 {'dispatch': 0.173, 'topology': 0.119, 'sevtau': 0.056, 'weak': 0.026, 'ops': 0.386}
+rep 4 70 {'dispatch': 0.203, 'topology': 0.09, 'sevtau': 0.031, 'weak': 0.023, 'ops': 0.44}
+rep 5 73 {'dispatch': 0.079, 'topology': 0.089, 'sevtau': 0.0, 'weak': 0.004, 'ops': 0.272}
+rep 6 69 {'dispatch': 0.109, 'topology': 0.096, 'sevtau': 0.013, 'weak': 0.024, 'ops': 0.355}
+rep 7 70 {'dispatch': 0.13, 'topology': 0.088, 'sevtau': 0.001, 'weak': 0.034, 'ops': 0.301}
+rep 8 71 {'dispatch': 0.094, 'topology': 0.111, 'sevtau': 0.007, 'weak': 0.0, 'ops': 0.292}
+rep 9 69 {'dispatch': 0.253, 'topology': 0.098, 'sevtau': 0.004, 'weak': 0.023, 'ops': 0.544}
+rep 10 67 {'dispatch': 0.12, 'topology': 0.07, 'sevtau': 0.0, 'weak': 0.015, 'ops': 0.355}
+rep 11 69 {'dispatch': 0.182, 'topology': 0.066, 'sevtau': 0.003, 'weak': 0.02, 'ops': 0.56}
+rep 12 69 {'dispatch': 0.083, 'topology': 0.144, 'sevtau': 0.008, 'weak': 0.012, 'ops': 0.271}
+rep 13 66 {'dispatch': 0.082, 'topology': 0.04, 'sevtau': 0.021, 'weak': 0.023, 'ops': 0.227}
+rep 14 66 {'dispatch': 0.182, 'topology': 0.11, 'sevtau': 0.009, 'weak': 0.002, 'ops': 0.537}

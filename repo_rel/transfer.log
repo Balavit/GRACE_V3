@@ -1,0 +1,9 @@
+ANDES n 3398 unstable 0.221 | PF n 12852 unstable 0.420
+rep 0 25 AUROC pf [0.886 0.935 0.961 0.965] | frozen FDR 0.602 FAR 0.016 t 39 | recal FDR 0.048 FAR 0.204 t 113
+rep 1 32 AUROC pf [0.894 0.922 0.916 0.956] | frozen FDR 0.309 FAR 0.069 t 45 | recal FDR 0.049 FAR 0.193 t 101
+rep 2 31 AUROC pf [0.823 0.915 0.963 0.972] | frozen FDR 0.526 FAR 0.059 t 41 | recal FDR 0.049 FAR 0.191 t 106
+rep 3 35 AUROC pf [0.899 0.94  0.916 0.938] | frozen FDR 0.492 FAR 0.006 t 80 | recal FDR 0.052 FAR 0.438 t 120
+rep 4 26 AUROC pf [0.845 0.938 0.949 0.958] | frozen FDR 0.616 FAR 0.015 t 36 | recal FDR 0.051 FAR 0.246 t 113
+rep 5 27 AUROC pf [0.795 0.912 0.957 0.948] | frozen FDR 0.473 FAR 0.102 t 52 | recal FDR 0.049 FAR 0.343 t 110
+rep 6 24 AUROC pf [0.834 0.929 0.946 0.965] | frozen FDR 0.035 FAR 0.305 t 81 | recal FDR 0.050 FAR 0.246 t 86
+rep 7 25 AUROC pf [0.905 0.948 0.943 0.966] | frozen FDR 0.442 FAR 0.016 t 84 | recal FDR 0.049 FAR 0.196 t 118

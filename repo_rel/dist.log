@@ -1,0 +1,11 @@
+base 3398 0.221 {'multiline': (561, np.float64(0.228)), 'loadtrip': (571, np.float64(0.203)), 'gentrip': (547, np.float64(0.245))}
+rep 0 62 {'base': 0.052, 'multiline': 0.146, 'loadtrip': 0.077, 'gentrip': 0.058} {'base': 0.035, 'multiline': 0.18, 'loadtrip': 0.03, 'gentrip': 0.017}
+rep 1 62 {'base': 0.045, 'multiline': 0.108, 'loadtrip': 0.045, 'gentrip': 0.04} {'base': 0.043, 'multiline': 0.098, 'loadtrip': 0.072, 'gentrip': 0.028}
+rep 2 55 {'base': 0.047, 'multiline': 0.145, 'loadtrip': 0.056, 'gentrip': 0.043} {'base': 0.036, 'multiline': 0.131, 'loadtrip': 0.053, 'gentrip': 0.036}
+rep 3 52 {'base': 0.05, 'multiline': 0.081, 'loadtrip': 0.033, 'gentrip': 0.084} {'base': 0.039, 'multiline': 0.074, 'loadtrip': 0.027, 'gentrip': 0.07}
+rep 4 52 {'base': 0.048, 'multiline': 0.072, 'loadtrip': 0.057, 'gentrip': 0.036} {'base': 0.034, 'multiline': 0.117, 'loadtrip': 0.083, 'gentrip': 0.053}
+rep 5 56 {'base': 0.044, 'multiline': 0.064, 'loadtrip': 0.044, 'gentrip': 0.0} {'base': 0.044, 'multiline': 0.117, 'loadtrip': 0.041, 'gentrip': 0.0}
+rep 6 57 {'base': 0.048, 'multiline': 0.085, 'loadtrip': 0.0, 'gentrip': 0.028} {'base': 0.044, 'multiline': 0.09, 'loadtrip': 0.001, 'gentrip': 0.062}
+rep 7 55 {'base': 0.05, 'multiline': 0.09, 'loadtrip': 0.0, 'gentrip': 0.065} {'base': 0.039, 'multiline': 0.044, 'loadtrip': 0.0, 'gentrip': 0.123}
+rep 8 55 {'base': 0.045, 'multiline': 0.08, 'loadtrip': 0.019, 'gentrip': 0.016} {'base': 0.043, 'multiline': 0.098, 'loadtrip': 0.072, 'gentrip': 0.016}
+rep 9 52 {'base': 0.047, 'multiline': 0.102, 'loadtrip': 0.0, 'gentrip': 0.022} {'base': 0.041, 'multiline': 0.095, 'loadtrip': 0.0, 'gentrip': 0.067}

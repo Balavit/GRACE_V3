@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+sims*/
+*.done
+train.log
+nohup.out

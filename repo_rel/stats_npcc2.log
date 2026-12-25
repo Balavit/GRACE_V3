@@ -1,0 +1,11 @@
+npcc2 n 1122 unstable 0.172 lines 198 ng 48
+npcc2 rep 0 time 98 A fdr 0.0449 B fdr 0.0633
+npcc2 rep 1 time 99 A fdr 0.0413 B fdr 0.0367
+npcc2 rep 2 time 98 A fdr 0.0456 B fdr 0.0721
+npcc2 rep 3 time 97 A fdr 0.0354 B fdr 0.0401
+npcc2 rep 4 time 96 A fdr 0.0374 B fdr 0.0466
+npcc2 rep 5 time 97 A fdr 0.0297 B fdr 0.0606
+npcc2 rep 6 time 98 A fdr 0.0414 B fdr 0.0504
+npcc2 rep 7 time 94 A fdr 0.0314 B fdr 0.0443
+npcc2 rep 8 time 94 A fdr 0.0388 B fdr 0.0457
+npcc2 rep 9 time 101 A fdr 0.0379 B fdr 0.0538

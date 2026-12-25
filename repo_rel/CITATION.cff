@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GRACE: conformal false-dismissal guarantee for time-adaptive transient stability assessment"
+authors:
+  - family-names: "Leema"
+    given-names: "A. Anny"
+    affiliation: "School of Computer Science and Engineering, Vellore Institute of Technology, Vellore, Tamil Nadu, India"
+  - family-names: "Balakrishnan"
+    given-names: "P."
+    affiliation: "School of Computer Science and Engineering, Vellore Institute of Technology, Vellore, Tamil Nadu, India"
+repository-code: "https://github.com/Balavit/GRACE_V2"
+license: MIT
+version: "1.0.0"
+date-released: "YYYY-MM-DD"        # TODO: date of the tagged release
+# doi: "10.5281/zenodo.XXXXXXX"    # TODO: uncomment after Zenodo has minted the DOI for the tagged release

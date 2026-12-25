@@ -1,0 +1,134 @@
+\begin{table}[!t]
+\caption{Two further time-adaptive baselines (our reimplementations, not the original code) against GRACE ($\alpha=5$\%), Protocol A, 8 partitions $\times$ 100 splits. Mean $\pm$ SD over partitions.}\label{tab:S16a}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+Method & FDR / \% & FAR / \% & Time / ms \\
+\midrule
+
+GRACE (CRC) & 4.7 $\pm$ 0.2 & 2.4 $\pm$ 1.4 & 39.0 $\pm$ 10.7 \\
+
+LSTM-conf after [10], $\theta=0.9$ & 10.3 $\pm$ 3.7 & 2.1 $\pm$ 0.9 & 32.9 $\pm$ 0.9 \\
+
+LSTM-conf, $\theta$ tuned & 10.4 $\pm$ 4.0 & 2.0 $\pm$ 1.0 & 32.4 $\pm$ 2.5 \\
+
+Trust score after [12], $\tau=1.5$ & 6.4 $\pm$ 4.1 & 1.7 $\pm$ 1.5 & 59.9 $\pm$ 4.7 \\
+
+Trust score, $\tau$ tuned & 7.6 $\pm$ 5.4 & 1.6 $\pm$ 1.4 & 49.5 $\pm$ 10.5 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{Reporting rate. GRACE ($\alpha=5$\%, Protocol A, 8 partitions $\times$ 100 splits) with 100 frames/s and with 30 frames/s (every third sample). Mean $\pm$ SD over partitions.}\label{tab:S16b}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Reporting & FDR / \% & FAR / \% & Time / ms & Undecided / \% \\
+\midrule
+
+100 frames/s (30, 60, 100, 150 ms) & 4.7 $\pm$ 0.2 & 2.4 $\pm$ 1.4 & 39.0 $\pm$ 10.7 & -- \\
+
+30 frames/s (33, 67, 100, 133 ms) & 4.8 $\pm$ 0.3 & 3.7 $\pm$ 2.2 & 47.6 $\pm$ 14.5 & 2.4 $\pm$ 2.7 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+Accuracy of the fixed-sign rule on the unseen lines at the four 30 frames/s instants: 0.954, 0.964, 0.967, 0.968.
+
+\begin{table}[!t]
+\caption{Residual gate (governor-aware residual, per-instant 99th percentile threshold) set on clean windows or on windows carrying the nominal PMU noise. FDR / FAR in \%, share of cases flagged in \%, 8 partitions; degradations are added to nominal noise. AUROC: corrupted against nominal-noise windows at 150 ms.}\label{tab:S16c}
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{No gate} & \multicolumn{3}{c}{Gate set on clean} & \multicolumn{3}{c}{Gate set on noisy} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Condition & FDR & FAR & FDR & FAR & flag & FDR & FAR & flag & AUROC \\
+\midrule
+
+nominal noise only & 4.3 & 2.6 & 1.7 & 17.9 & 15.1 & 4.3 & 3.0 & 0.4 & -- \\
+
+noise $\times3$ & 4.2 & 2.6 & 1.7 & 18.5 & 15.6 & 2.1 & 14.0 & 11.5 & 1.00 \\
+
+frame loss 5\% & 3.9 & 2.5 & 1.2 & 18.6 & 15.4 & 3.9 & 2.6 & 0.1 & 0.48 \\
+
+frame loss 20\% & 3.2 & 3.2 & 0.8 & 21.3 & 16.4 & 3.2 & 3.3 & 0.2 & 0.46 \\
+
+PMU loss 10\% & 2.7 & 4.5 & 0.9 & 20.8 & 16.1 & 2.7 & 4.7 & 0.3 & 0.44 \\
+
+PMU loss 30\% & 1.1 & 9.5 & 0.5 & 26.8 & 18.2 & 1.1 & 9.6 & 0.1 & 0.35 \\
+
+skew $\le$2 frames & 2.0 & 9.3 & 0.3 & 34.0 & 20.3 & 2.0 & 9.4 & 0.1 & 0.45 \\
+
+skew $\le$4 frames & 1.4 & 15.8 & 0.2 & 41.6 & 21.8 & 1.4 & 15.9 & 0.1 & 0.41 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{Labels and margin targets recomputed with the equivalent machine G10 excluded from the separation criterion, against the original labels (40 partitions, $\alpha=5$\%). Mean $\pm$ SD over partitions.}\label{tab:S16d}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrr}
+\toprule
+Protocol & Labels & FDR / \% & FAR / \% & Time / ms \\
+\midrule
+
+A & original & 4.6 $\pm$ 0.3 & 3.8 $\pm$ 4.7 & 41.3 $\pm$ 16.5 \\
+
+A & G10 excluded & 4.8 $\pm$ 0.2 & 6.8 $\pm$ 8.3 & 60.1 $\pm$ 20.2 \\
+
+B & original & 6.3 $\pm$ 1.4 & 4.0 $\pm$ 4.7 & 40.8 $\pm$ 13.8 \\
+
+B & G10 excluded & 6.8 $\pm$ 1.4 & 11.5 $\pm$ 10.9 & 63.3 $\pm$ 17.8 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{Realistic clearing times (3--6 cycles, 85\%; 8--18 cycles otherwise), 1,200 contingencies of which 1,188 are usable, 41 unstable ($\alpha=5$\%, 40 partitions). Mean $\pm$ SD over partitions.}\label{tab:S16e}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Protocol & $\alpha$ / \% & FDR / \% & FAR / \% & Time / ms & Undecided / \% \\
+\midrule
+
+A & 5 & 0.0 $\pm$ 0.0 & 99.9 $\pm$ 0.5 & 147.3 $\pm$ 1.1 & 97.4 $\pm$ 1.1 \\
+
+A & 10 & 3.4 $\pm$ 2.9 & 58.9 $\pm$ 35.0 & 115.1 $\pm$ 32.1 & 57.9 $\pm$ 34.1 \\
+
+A & 20 & 15.0 $\pm$ 2.5 & 6.4 $\pm$ 8.5 & 60.7 $\pm$ 24.9 & 6.5 $\pm$ 8.1 \\
+
+B & 5 & 0.1 $\pm$ 0.4 & 98.6 $\pm$ 3.5 & 146.4 $\pm$ 2.8 & 96.1 $\pm$ 3.9 \\
+
+B & 10 & 4.2 $\pm$ 4.8 & 59.9 $\pm$ 28.4 & 114.1 $\pm$ 27.8 & 58.4 $\pm$ 28.0 \\
+
+B & 20 & 17.3 $\pm$ 5.8 & 11.5 $\pm$ 9.7 & 60.7 $\pm$ 18.5 & 11.3 $\pm$ 9.3 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{Sweep of the physics weight $\lambda_{phys}=0.01\beta_{p}$ of the soft-penalty variant on the full data, 12 partitions (Protocol A, $\alpha=5$\%). $r_{B}$: RMS swing residual at 100 ms (PI input scaling). Mean $\pm$ SD over partitions.}\label{tab:S16f}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrrrr}
+\toprule
+$\lambda_{phys}$ & Acc.\ 150 ms & $r_{B}$ & GRACE FDR / \% & FAR / \% & Time / ms \\
+\midrule
+
+0.0001 & 0.950 $\pm$ 0.013 & 2.52 $\pm$ 0.21 & 4.9 $\pm$ 0.3 & 4.0 $\pm$ 2.0 & 46.3 $\pm$ 7.4 \\
+
+0.001 & 0.931 $\pm$ 0.015 & 2.48 $\pm$ 0.19 & 4.7 $\pm$ 0.2 & 5.1 $\pm$ 2.5 & 48.5 $\pm$ 5.0 \\
+
+0.01 & 0.927 $\pm$ 0.017 & 2.19 $\pm$ 0.21 & 4.6 $\pm$ 0.2 & 5.5 $\pm$ 2.8 & 49.0 $\pm$ 5.0 \\
+
+0.1 & 0.927 $\pm$ 0.017 & 1.64 $\pm$ 0.16 & 4.7 $\pm$ 0.2 & 5.5 $\pm$ 2.7 & 48.9 $\pm$ 4.9 \\
+
+1 & 0.927 $\pm$ 0.017 & 1.53 $\pm$ 0.13 & 4.7 $\pm$ 0.2 & 5.6 $\pm$ 2.8 & 49.0 $\pm$ 5.0 \\
+
+\bottomrule
+\end{tabular}
+\end{table}

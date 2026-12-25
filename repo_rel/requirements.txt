@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.9
+autograd>=1.7          # SwingNet (model.py)
+andes==1.8.7           # simulation only (gen.py, gen2.py, inv_fail.py)
+torch>=2.3             # only for dl_models.py / exp_dl.py (GRU, transformer, graph network)

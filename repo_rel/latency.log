@@ -1,0 +1,9 @@
+{'cpu': 'x86_64', 'python': '3.13.18', 'numpy': '2.5.3', 'cores_used': 1, 'model': 'Intel(R) Xeon(R) Processor @ 2.10GHz'}
+
+3 {'prep': np.float64(21.7), 'infer': np.float64(12.8), 'total': np.float64(32.5)} p99 total 67.8
+6 {'prep': np.float64(19.0), 'infer': np.float64(13.2), 'total': np.float64(25.7)} p99 total 72.3
+10 {'prep': np.float64(13.0), 'infer': np.float64(11.4), 'total': np.float64(30.0)} p99 total 83.6
+15 {'prep': np.float64(14.2), 'infer': np.float64(13.4), 'total': np.float64(39.6)} p99 total 100.9
+decision rule {'mean': np.float64(31.194145866174946), 'median': np.float64(27.324500479153357), 'p99': np.float64(66.6679684945848), 'max': np.float64(135.67900168709457)}
+scaling {4: (np.float64(9.3), np.float64(15.0), 27169), 10: (np.float64(15.6), np.float64(17.8), 53665), 29: (np.float64(26.7), np.float64(17.4), 137569), 48: (np.float64(60.0), np.float64(17.9), 221473), 100: (np.float64(182.0), np.float64(25.2), 451105), 200: (np.float64(339.7), np.float64(50.2), 892705), 500: (np.float64(844.0), np.float64(100.9), 2217505), 1000: (np.float64(1610.8), np.float64(277.5), 4425505)}
+calib {200: np.float64(0.1), 2000: np.float64(0.26), 20000: np.float64(2.33), 200000: np.float64(24.56)} train {10: 7.704695224761963, 48: 30.257263898849487, 100: 57.57378959655762, 200: 120.43620347976685}

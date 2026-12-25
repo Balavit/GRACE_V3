@@ -1,0 +1,23 @@
+PF n 12852 unstable 0.42 lines 34
+/home/claude/work/code/model.py:40: RuntimeWarning: invalid value encountered in scalar divide
+  self.rAs = onp.sqrt((rA ** 2 * m).sum() / (m.sum() * self.ng)) + 1e-9
+/home/claude/work/code/model.py:41: RuntimeWarning: invalid value encountered in scalar divide
+  self.rBs = onp.sqrt((rB ** 2 * m).sum() / (m.sum() * self.ng)) + 1e-9
+/home/claude/work/code/model.py:40: RuntimeWarning: invalid value encountered in scalar divide
+  self.rAs = onp.sqrt((rA ** 2 * m).sum() / (m.sum() * self.ng)) + 1e-9
+/home/claude/work/code/model.py:41: RuntimeWarning: invalid value encountered in scalar divide
+  self.rBs = onp.sqrt((rB ** 2 * m).sum() / (m.sum() * self.ng)) + 1e-9
+PF rep 0 913 A fdr 0.0504 far 0.0205 B fdr 0.053
+/home/claude/work/code/model.py:40: RuntimeWarning: invalid value encountered in scalar divide
+  self.rAs = onp.sqrt((rA ** 2 * m).sum() / (m.sum() * self.ng)) + 1e-9
+/home/claude/work/code/model.py:41: RuntimeWarning: invalid value encountered in scalar divide
+  self.rBs = onp.sqrt((rB ** 2 * m).sum() / (m.sum() * self.ng)) + 1e-9
+PF rep 1 898 A fdr 0.0485 far 0.0707 B fdr 0.0701
+PF rep 2 51 A fdr 0.0499 far 0.0449 B fdr 0.0559
+PF rep 3 50 A fdr 0.049 far 0.0518 B fdr 0.0734
+PF rep 4 51 A fdr 0.0486 far 0.1372 B fdr 0.06
+PF rep 5 49 A fdr 0.0481 far 0.032 B fdr 0.0544
+PF rep 6 52 A fdr 0.0496 far 0.0675 B fdr 0.0605
+PF rep 7 55 A fdr 0.0489 far 0.0456 B fdr 0.0691
+PF rep 8 51 A fdr 0.0501 far 0.0441 B fdr 0.0464
+PF rep 9 52 A fdr 0.0486 far 0.0525 B fdr 0.0459

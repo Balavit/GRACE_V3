@@ -1,0 +1,4 @@
+Environment used to prepare the revision (analysis and smoke tests of the new scripts):
+  Python 3.13, numpy 2.5.3, scipy 1.18.1, scikit-learn 1.9.1, matplotlib 3.11.2, autograd 1.9.1
+Simulations of the paper: ANDES 1.8.7.  Set OMP_NUM_THREADS=1 for single-thread runs.
+[AUTHORS: replace this file by the output of `pip freeze` of the environment in which the reported results were produced.]
